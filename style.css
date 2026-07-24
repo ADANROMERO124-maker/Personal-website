@@ -1,0 +1,47 @@
+.items {
+
+    font-family: helvetica;
+
+color: white;
+
+font-size: 18px;
+
+padding: 5px;
+
+
+
+
+}
+
+nav {
+    background-color: #272D33;
+
+    padding: 5px;
+
+    display: flex;
+
+    justify-content: space-around;
+
+    color: white;
+    font-family: helvetica;
+    font-size: 18px;
+}
+
+.hero {
+    font-family: helvetica;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.hero-btn {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 5%;
+
+}
+
