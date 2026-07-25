@@ -45,3 +45,24 @@ nav {
 
 }
 
+#About-Me {
+       margin-top: 75px;
+
+       margin-bottom: 80px;
+}
+
+#Favorite-Games {
+       margin-top: 65px;
+
+       margin-bottom: 90px;
+}
+
+#Contact {
+       margin-top: 80px;
+
+       margin-bottom: 85px;
+}
+
+.game-img {
+    width: 85px;
+}
